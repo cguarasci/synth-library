@@ -76,7 +76,7 @@ const Inventory = () => {
   const itemsForCurrentPage = filteredInventory.slice(startIndex, endIndex);
   
   return (
-    <div style={{ marginTop: '150px', minHeight: '900px', minWidth: 'fit-content' }}>
+    <div className="inventory-content">
       <div style={{ position: 'relative', marginBottom: '20px', overflowX: 'clip' }}>
         <img style={{ position: 'absolute', marginTop: '10px' }} className="mono-cable" src={process.env.PUBLIC_URL + '/images/mono-cable.png'} alt="Mono Cable" />
         <input
@@ -110,7 +110,6 @@ const Inventory = () => {
             right: '-30px',
             width: 'calc(100% - 350px)',
             height: '100%',
-            zIndex: '-1',
             transform: 'translateY(-50%)'
           }}
         >

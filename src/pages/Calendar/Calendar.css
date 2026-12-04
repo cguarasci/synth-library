@@ -1,19 +1,18 @@
 .calendar-content {
-    margin: 20px;
-    margin-top: 110px;
     min-height: 800px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-items: center;
-    border-radius: 1%;
-    padding: 30px 80px 80px 80px;
+    padding: 0 100px 100px 100px;
     justify-content: space-between;
-    background-color: rgba(0, 0, 0, 0.15);
+    background: linear-gradient(rgb(228, 211, 255), rgb(192, 152, 255));
     color: black;
 }
 
 .cal-header {
-    font-size: xx-large;
-    margin-bottom: 50px;
+    font-size: clamp(2rem, 8vw + 1rem, 8rem);
+    font-weight: 1000;
+    margin-top: 18vh;
+    margin-bottom: 4vh;
 }

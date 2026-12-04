@@ -1,3 +1,10 @@
+.inventory-content {
+    background: linear-gradient(rgb(228, 211, 255), rgb(192, 152, 255));
+    margin-top: 150px;
+    min-height: 900px;
+    min-width: fit-content;
+}
+
 .panel-array {
     display: flex;
     flex-wrap: wrap;

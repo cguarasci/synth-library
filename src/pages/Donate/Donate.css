@@ -1,9 +1,25 @@
+.donate-title {
+    font-weight: 1000;
+    margin: 140px 8vh 0 8vh;
+    font-size: clamp(1rem, 7cqi, 10rem);
+    line-height: 1;
+}
+
 .donate-content {
-    margin: 30px;
-    margin-top: 120px;
+    margin: 30px 8.5vh;
     color: white;
     display: flex;
     gap: 100px;
+    container-type: inline-size;
+}
+
+.donation-title {
+    font-weight: 1000;
+}
+
+.donate-white-link {
+    font-style: italic;
+    color: white;
 }
 
 @media (max-width: 957px) {

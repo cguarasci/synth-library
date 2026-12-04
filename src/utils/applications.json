@@ -1,6 +1,8 @@
 {
-    "status": 0,
-    "phrase": ["Applications Are Open!", "Apply For the Waitlist!", "Applications Are Currently Closed"],
+    "status": 2,
+    "title": ["APPLICATIONS ARE OPEN!", "APPLY FOR THE WAITLIST", "APPLICATIONS ARE CURRENTLY CLOSED"],
+    "description": ["Please use the email address you would like to use for your account.", "Please use the email address you would like to use for your account.", ""],
     "stoplight": ["green-stoplight.png", "yellow-stoplight.png", "red-stoplight.png"],
-    "glow": ["green-glow", "yellow-glow", "red-glow"]
+    "glow": ["green-glow", "yellow-glow", "red-glow"],
+    "color": ["rgb(0, 255, 0)", "rgb(255, 242, 0)", "rgb(255, 0, 0)"]
 }

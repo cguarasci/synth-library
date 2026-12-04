@@ -64,16 +64,16 @@ const Home = () => {
               </div>
             </div>
             <div className="sec-two-text">
-              <h2 className="sec-two-header">What Is Synth Library Orlando?</h2>
+              <h2 className="sec-two-header">WHAT IS SYNTH LIBRARY ORLANDO?</h2>
               <p className="sec-two-description">Synth Library Orlando is a lending library, coming soon, for electronic music equipment and tools for locals living in Orlando, Florida. We are here to bring cost prohibitive music resources (like synthesizers) to the community of Orlando. Check out equipment, totally free, for 4 weeks at a time.</p>
-              {/* <svg viewBox="0 0 2000 300">
+              <svg className="synth-wave" viewBox="0 0 2000 300" preserveAspectRatio="none">
                 <path
                   d="M0,50 C250,100 250,0 500,0 S750,100 1000,100 1250,0 1500,0 S1750,100 2000,100"
                   fill="none"
                   stroke="#88cc33"
                   strokeWidth="4"
                 />
-              </svg> */}
+              </svg>
             </div>
           </div>
           {/* <div class="section sec-three" id="section3">
