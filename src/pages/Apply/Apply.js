@@ -22,7 +22,7 @@ const Apply = () => {
             <img className={"stoplight " + [applicationsData?.['glow'][applicationsData?.['status']]]} src={process.env.PUBLIC_URL + '/images/icons/' + applicationsData?.['stoplight'][applicationsData?.['status']]} alt="Green Stoplight" />
             <h2 className="app-info-title">{applicationsData?.['title'][applicationsData?.['status']]}</h2>
           </div>
-          <p style={{display: applicationsData?.status != 2 ? 'flex' : 'none'}}>{applicationsData?.['description'][applicationsData?.['status']]}</p>
+          <p style={{display: applicationsData?.status !== 2 ? 'flex' : 'none'}}>{applicationsData?.['description'][applicationsData?.['status']]}</p>
           <a className="new-window-button" href={formLink} target="_blank" rel="noopener noreferrer">OPEN IN NEW WINDOW</a>
           <iframe src={formLink + '?embedded=true'} width="100%" height="725" frameborder="0" title="Application Form">Loading…</iframe>
         </div>
