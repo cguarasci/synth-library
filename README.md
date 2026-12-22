@@ -4,4 +4,5 @@
 
 The website for Synth Library in Orlando, used as a hub for prospective members to apply and current members to check out equipment.
 
-![image](./public/images/Inventory.png)
+## Link to Demo Video:
+[![Demo](https://img.youtube.com/vi/GSAZzOoqzy8/0.jpg)](https://www.youtube.com/watch?v=GSAZzOoqzy8)
